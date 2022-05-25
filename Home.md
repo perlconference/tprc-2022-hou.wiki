@@ -18,7 +18,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Origami BOF]]
 * [[Perl Mongeresses BOF]]
 * [[Glassblowing BOF]] (?)
-* [[Baseball BOF]] (Pirates vs. Tigers, Wed)
+* [[Baseball BOF]] (Astros vs. Mets, Tue)
 * [[Rock Climbing BOF]]
 * [[Karaoke BOF]]
 
