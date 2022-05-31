@@ -48,6 +48,6 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 
 * [[Airport Parking and Ground Transportation]]
 * [[Conference Venue and Parking Near Conference Center|Conference-Venue-and-Parking-Near-Conference-Center]]
-* [[Weather]]
+* [Weather](https://www.accuweather.com/en/us/houston/77002/june-weather/351197?year=2022)
 * [[Transportation Alerts|Transportation-Alerts]]
 * [[Houston maps|HOU-maps]]
