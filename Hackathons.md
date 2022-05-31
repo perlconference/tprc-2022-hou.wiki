@@ -1,6 +1,6 @@
 # Hackathons
 
-We have space for face-to-face collaboration for the full day before the conference (Tuesday May 21st), and the full day after the conference (Saturday May 25th). We will do our best to connect Volunteers to Projects, or you might get a boost from working on your own project in a room full of knowledgeable peers. 
+We have space for face-to-face collaboration for the full day before the conference (Tuesday June 21st), and the full day after the conference (Saturday June 25th). We will do our best to connect Volunteers to Projects, or you might get a boost from working on your own project in a room full of knowledgeable peers. 
 
 Anyone who shows up thinking they have nothing to offer will be asked to review documentation (Raku's, or smaller projects), because "beginner's eyes" are valuable and not reproducible. First-time readers can find problems that the original authors will never see on their own. We have gotten several long-term Raku contributors in just this way!
 
