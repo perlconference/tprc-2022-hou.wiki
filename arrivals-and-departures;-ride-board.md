@@ -4,7 +4,7 @@
 
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
-| 23:38 IAH | R Geoffrey Avery | [AA 2790](https://flightaware.com/live/flight/AA2790) DFW | [AA 952](https://flightaware.com/live/flight/AA952) PHL | no, visit family until Monday check in |
+| 23:38 IAH | R Geoffrey Avery | [AA 2790](https://flightaware.com/live/flight/AAL2790) DFW | [AA 952](https://flightaware.com/live/flight/AAL952) PHL | no, visit family until Monday check in |
 
 
 ## Sun 19
@@ -44,7 +44,7 @@
 
 | Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
-| 17:59 IAH | R Geoffrey Avery | [AA 1661](https://flightaware.com/live/flight/AA1661) CLT | [AA 1081](https://flightaware.com/live/flight/AA1091) PHL | yes |
+| 17:59 IAH | R Geoffrey Avery | [AA 1661](https://flightaware.com/live/flight/AAL1661) CLT | [AA 1081](https://flightaware.com/live/flight/AAL1091) PHL | yes |
 
 ## Sun 26
 
