@@ -1,9 +1,59 @@
 # Arrivals
 
-Uri - JetBlue 2033 BOS to IAH - lands at 12:52pm
-taking hotel shuttle
+## Sat 18
+
+| Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+| 23:38 IAH | R Geoffrey Avery | [AA 2790](https://flightaware.com/live/flight/AA2790) DFW | [AA 952](https://flightaware.com/live/flight/AA952) PHL | no, visit family until Monday check in |
+
+
+## Sun 19
+
+| Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Mon 20
+
+| Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Tue 21
+
+| Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Wed 22
+
+| Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Other
+
+| Day | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
+| --- | --- | --- |  --- |  --- |  --- |
+| Unknown | 12:52 IAH | Uri | [JBU 2033](https://flightaware.com/live/flight/JBU2033) BOS | | yes |
 
 # Departures
-Uri - JetBlue 932 IAH to BOS - leaves at 1:37pm
-taking hotel shuttle
+
+## Fri 24
+
+| Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Sat 25
+
+| Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+| 17:59 IAH | R Geoffrey Avery | [AA 1661](https://flightaware.com/live/flight/AA1661) CLT | [AA 1081](https://flightaware.com/live/flight/AA1091) PHL | yes |
+
+## Sun 26
+
+| Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- |
+
+## Other
+
+| Day | Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
+| --- | --- | --- | --- | --- | --- |
+| Unknown | 13:37 IAH | Uri | [JBU 932](https://flightaware.com/live/flight/JBU932) BOS | | yes |
 
