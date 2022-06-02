@@ -7,9 +7,10 @@ Anyone who shows up thinking they have nothing to offer will be asked to review 
 Forward-thinking hackers can note their projects and/or projected presence here:
 ### Projects
 * Raku documentation review
-* Perl&Raku Navigators (language servers for IDEs)
+* Perl IDE's and Editors - VS Code (Language server), Vim, Emacs, Jetbrains, others 
 
 ### Planned attendance
 * Bruce Gray (Util)
 * Brian Scannell
+* Dean Hamstead
 
