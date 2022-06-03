@@ -38,7 +38,7 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * [Waffle House](https://goo.gl/maps/RqYJCxrXKp9wt3NX9) - Short order diner
 * [Denny's Diner](https://goo.gl/maps/yyxQpu5752S6K2T39)
 
-# Willow Brook
+## Willowbrook
 
 Down the beltway, there's another Mall area with a little more liveliness.
 
@@ -53,7 +53,7 @@ Down the beltway, there's another Mall area with a little more liveliness.
 * [Fuddruckers Burgers](https://goo.gl/maps/nVPgjyPy3QsX7D3h7) - Great burgers with wedge fries.
 * [Freebirds World Burrito](https://goo.gl/maps/tuzf8vU4pKCn1Eim7) - Top-notch burritos MUCH better than Chipolte. Say hi to lady liberty!
 
-# The Woodlands 
+## The Woodlands 
 
 This is a little bit of a drive but has some really nice restaurants and hangout areas.
 
@@ -65,14 +65,14 @@ This is a little bit of a drive but has some really nice restaurants and hangout
 * [Taqueria Arandas](https://goo.gl/maps/cEAungyiDBHEXbVBA) - Good local Taqueria experience. They're open late
 * [El Tiempo](https://goo.gl/maps/GiH6jyacFdBgHjdc6) - Good local texmex.
 
-* Unique and worth the drive
+## Unique and worth the drive
 
 These recommendations are a little bit of a journey but come highly recommended by local Houstonians.
 
 * 
 
 
-# Bars
+## Bars
 * [Baker Street Pub](https://goo.gl/maps/kpkqkKLSigjSe746A) - Awesome British pub in the woodlands
 * [Goose's Acre](https://g.page/GoosesAcre?share) - Nice outdoor seating by the river walk in the woodlands
 * [Cru Food and wine bar](https://g.page/CruWoodlands?share) - In village green. Nice place to hang out.
