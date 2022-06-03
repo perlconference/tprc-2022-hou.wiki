@@ -1,5 +1,25 @@
 
-## Walking
+## Walking distance
+
+There are several restaurants within walking distance or a 1-minute drive away. There are no links on these. They are not necessarily recommended unless comments are added to them.
+
+* Starbucks is in the hotel
+* Uncle Tong's Chinese Restaurant
+* Jimmy John's
+* Schlotzky's
+* Rising Roll Gourmet Cafe
+* Lone Star Donuts
+* Whataburger - Texas burger joint. Try the Taquitos or a BOB for breakfast
+* Taco Bell
+* Monterey's Little Mexico
+* McDonald's
+* Jack in the Box
+* Wendy's
+* IHOP
+* Brown Sugar's BBQ
+* [International Market](https://goo.gl/maps/v2prp5kDDSJEutHHA) - I have never been but it has some food joints in it.
+* Pollo Campero
+
 * [Ichibon Hiubachi and Sushi](https://goo.gl/maps/yq8mrbLFPZNMy6cn6) - 
 
 ## Nearby Driving
