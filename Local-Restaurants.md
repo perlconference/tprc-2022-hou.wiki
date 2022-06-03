@@ -4,6 +4,7 @@
 There are several restaurants within walking distance or a 1-minute drive away. There are no links on these. They are not necessarily recommended unless comments are added to them.
 
 * Starbucks is in the hotel
+* [Ichibon Hiubachi and Sushi](https://goo.gl/maps/yq8mrbLFPZNMy6cn6) - 
 * Uncle Tong's Chinese Restaurant
 * Jimmy John's
 * Schlotzky's
@@ -21,9 +22,6 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * Pollo Campero
 * Popeyes Louisiana Kitchen (fast food)
 * Church's Chicken (fast food)
-* 
-
-* [Ichibon Hiubachi and Sushi](https://goo.gl/maps/yq8mrbLFPZNMy6cn6) - 
 
 ## Nearby Driving
 
