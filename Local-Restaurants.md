@@ -35,7 +35,6 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * [Lenny's Grill and Subs](https://goo.gl/maps/NMBefQiC82EUE4FZ8) - This is a favorite sub-shop destination. Great bread, great ingredients.
 * [Waffle House](https://goo.gl/maps/RqYJCxrXKp9wt3NX9) - Short order diner
 * [Denny's Diner](https://goo.gl/maps/yyxQpu5752S6K2T39)
-* [Rudy's Country Store BBQ](https://goo.gl/maps/xHbJJW4tmcoLwbna6)
 
 ## Willowbrook
 
@@ -65,6 +64,7 @@ This is a little bit of a drive but has some really nice restaurants and hangout
 * [Ghengis Grill](https://goo.gl/maps/Dtg6befVJSvDJxv98) - Choose your ingredients and they cook them.
 * [Taqueria Arandas](https://goo.gl/maps/cEAungyiDBHEXbVBA) - Good local Taqueria experience. They're open late
 * [El Tiempo](https://goo.gl/maps/GiH6jyacFdBgHjdc6) - Good local texmex.
+* [Rudy's Country Store BBQ](https://goo.gl/maps/xHbJJW4tmcoLwbna6) - Not far. Half way to the Woodlands
 
 ## Unique and worth the drive
 
