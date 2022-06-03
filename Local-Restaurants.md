@@ -69,6 +69,7 @@ This is a little bit of a drive but has some really nice restaurants and hangout
 
 These recommendations are a little bit of a journey but come highly recommended by local Houstonians.
 
+* [Sambuca](https://goo.gl/maps/KFko8FvgU2rcwFw86) - Has a dance floor and can be noisy at night. Awesome food
 * 
 
 
@@ -77,3 +78,6 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Goose's Acre](https://g.page/GoosesAcre?share) - Nice outdoor seating by the river walk in the woodlands
 * [Cru Food and wine bar](https://g.page/CruWoodlands?share) - In village green. Nice place to hang out.
 * [Molly's Pub](https://goo.gl/maps/TUz4TBsqECzR7U5B8) - Just south of the woodlands.
+* [The Flying Saucer](https://g.page/FlyingSaucerHouston?share) - Hundreds of beers on tap
+* [Dean's](https://g.page/deansdowntown?share) - Part of a row of bars downtown
+* 
