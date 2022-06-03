@@ -37,10 +37,10 @@ This is a little bit of a drive but has some really nice restaurants and hangout
 * [Landrys Seafood](https://goo.gl/maps/6PhXAjaEGRYTPtbZ6) - Good outdoor seating along the river walk
 * [Freebirds World Burrito](https://goo.gl/maps/n1R6JyQm3dwGduuS9) - Top notch burritos MUCH better than Chipolte. Say hi to lady liberty!
 * [Ghengis Grill](https://goo.gl/maps/Dtg6befVJSvDJxv98) - Choose your ingredients and they cook it.
-
-* 
+* [Taqueria Arandas](https://goo.gl/maps/cEAungyiDBHEXbVBA) - Good local Taqueria experience. They're open late
 
 # Bars
 * [Baker Street Pub](https://goo.gl/maps/kpkqkKLSigjSe746A) - Awesome british pub in the woodlands
 * [Goose's Acre](https://g.page/GoosesAcre?share) - Nice outdoor seating by the river walk in the woodlands
-* 
+* [Cru Food and wine bar](https://g.page/CruWoodlands?share) - In village green. Nice place to hang out.
+* [Molly's Pub](https://goo.gl/maps/TUz4TBsqECzR7U5B8) - Just south of the woodlands.
