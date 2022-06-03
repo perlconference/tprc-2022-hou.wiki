@@ -80,7 +80,7 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Goodson's Cafe](https://g.page/goodsonscafe?share) - Not far over in Tomball. It's all about the Chicken Fried Steak!
 * [Hobbit Cafe](https://goo.gl/maps/JcZvfH95PyBZZWGn6) - Quirky and Nerdy
 * [Mucky Duck](https://g.page/Mcgonigelspubbar?share) - Food and Music
-* 
+* [Kenny and Ziggy's](https://goo.gl/maps/QR6DRPQombYiMWK19) - Authentic New York Deli
 
 ## Bars
 
@@ -94,5 +94,3 @@ Some of these bars are a little ways away. Nothing wrong with local bars too!
 * [Dean's](https://g.page/deansdowntown?share) - Part of a row of bars downtown
 * [El Club No Minors](https://g.page/elpatioakaclubnominors?share) - Beware the blue Margaritas and roaving mariachis 
 * [Little Woodrows](https://goo.gl/maps/9U88FsJQGsSUbHLPA) - Outdoor bar
-* [Kenny and Ziggy's](https://goo.gl/maps/QR6DRPQombYiMWK19) - Authentic New York Deli
-* 
