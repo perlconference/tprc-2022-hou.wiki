@@ -37,6 +37,8 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * [Lenny's Grill and Subs](https://goo.gl/maps/NMBefQiC82EUE4FZ8) - This is a favorite sub-shop destination. Great bread, great ingredients.
 * [Waffle House](https://goo.gl/maps/RqYJCxrXKp9wt3NX9) - Short order diner
 * [Denny's Diner](https://goo.gl/maps/yyxQpu5752S6K2T39)
+* [Rudy's Country Store BBQ](https://goo.gl/maps/xHbJJW4tmcoLwbna6)
+* 
 
 ## Willowbrook
 
@@ -72,6 +74,7 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Sambuca](https://goo.gl/maps/KFko8FvgU2rcwFw86) - Has a dance floor and can be noisy at night. Awesome food
 * [Darband Shishkabob](https://goo.gl/maps/JNqYXhq5bHyP3n2XA) - Great food. Fast. They make the flat bread fresh seconds before it is served to you.
 * [Rice Village](https://goo.gl/maps/Te6Ey282zPQFnUah7) - This place has many local restaurants and bars. It's a great place to explore, eat, and hang out.
+* [Pinkerton BBQ](https://goo.gl/maps/5UDRNNcLPWmvurxk8) - Hard to get parking, often a line. Little seating. They also run out of food before closing more often than they should
 
 
 ## Bars
