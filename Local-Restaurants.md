@@ -38,7 +38,6 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * [Waffle House](https://goo.gl/maps/RqYJCxrXKp9wt3NX9) - Short order diner
 * [Denny's Diner](https://goo.gl/maps/yyxQpu5752S6K2T39)
 * [Rudy's Country Store BBQ](https://goo.gl/maps/xHbJJW4tmcoLwbna6)
-* 
 
 ## Willowbrook
 
