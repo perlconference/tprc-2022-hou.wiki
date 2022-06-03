@@ -92,7 +92,7 @@ Some of these bars are a little ways away. Nothing wrong with local bars too!
 * [Goose's Acre](https://g.page/GoosesAcre?share) - Nice outdoor seating by the river walk in the woodlands
 * [Cru Food and wine bar](https://g.page/CruWoodlands?share) - In village green. Nice place to hang out.
 * [Molly's Pub](https://goo.gl/maps/TUz4TBsqECzR7U5B8) - Just south of the woodlands.
-* [The Flying Saucer](https://g.page/FlyingSaucerHouston?share) - Hundreds of beers on tap
+* [The Flying Saucer](https://g.page/FlyingSaucerHouston?share) - Hundreds of beers on tap downtown
 * [Dean's](https://g.page/deansdowntown?share) - Part of a row of bars downtown
 * [El Club No Minors](https://g.page/elpatioakaclubnominors?share) - Beware the blue Margaritas and roaving mariachis 
 * [Little Woodrows](https://goo.gl/maps/9U88FsJQGsSUbHLPA) - Outdoor bar
