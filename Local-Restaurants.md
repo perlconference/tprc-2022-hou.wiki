@@ -82,6 +82,7 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Hobbit Cafe](https://goo.gl/maps/JcZvfH95PyBZZWGn6) - Quirky and Nerdy
 * [Mucky Duck](https://g.page/Mcgonigelspubbar?share) - Food and Music
 * [Kenny and Ziggy's](https://goo.gl/maps/QR6DRPQombYiMWK19) - Authentic New York Deli
+* [Goode Company BBQ](https://goo.gl/maps/yQytJJ3YkQ37ST2U9)
 
 ## Bars
 
