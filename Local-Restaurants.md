@@ -77,7 +77,10 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Darband Shishkabob](https://goo.gl/maps/JNqYXhq5bHyP3n2XA) - Great food. Fast. They make the flat bread fresh seconds before it is served to you.
 * [Rice Village](https://goo.gl/maps/Te6Ey282zPQFnUah7) - This place has many local restaurants and bars. It's a great place to explore, eat, and hang out.
 * [Pinkerton BBQ](https://goo.gl/maps/5UDRNNcLPWmvurxk8) - Hard to get parking, often a line. Little seating. They also run out of food before closing more often than they should
-* [Goodson's Cafe](https://g.page/goodsonscafe?share) Not far over in Tomball. It's all about the Chicken Fried Steak!
+* [Goodson's Cafe](https://g.page/goodsonscafe?share) - Not far over in Tomball. It's all about the Chicken Fried Steak!
+* [Hobbit Cafe](https://goo.gl/maps/JcZvfH95PyBZZWGn6) - Quirky and Nerdy
+* [Mucky Duck](https://g.page/Mcgonigelspubbar?share) - Food and Music
+* 
 
 ## Bars
 
@@ -91,4 +94,5 @@ Some of these bars are a little ways away. Nothing wrong with local bars too!
 * [Dean's](https://g.page/deansdowntown?share) - Part of a row of bars downtown
 * [El Club No Minors](https://g.page/elpatioakaclubnominors?share) - Beware the blue Margaritas and roaving mariachis 
 * [Little Woodrows](https://goo.gl/maps/9U88FsJQGsSUbHLPA) - Outdoor bar
+* [Kenny and Ziggy's](https://goo.gl/maps/QR6DRPQombYiMWK19) - Authentic New York Deli
 * 
