@@ -1,0 +1,46 @@
+
+## Walking
+* [Ichibon Hiubachi and Sushi](https://goo.gl/maps/yq8mrbLFPZNMy6cn6) - 
+
+## Nearby Driving
+
+* [Pappasito's Cantina](https://goo.gl/maps/THftZ4g4A1fYzxX66) - If you want good texmex, this is the place to go. Portions are large. Try the queso!
+* [Black Bear Diner](https://goo.gl/maps/ui1QWvxHWnkBdQLU7) - Has a cult following. Try the bacon
+* [Pappa's Seafood](https://goo.gl/maps/b2wSKZTtML8Ra8Bn8) - Anything Pappas is usually good.
+* [Saltgrass Steak House](https://goo.gl/maps/mFrWqN4Rnu1bYz8U6) - Somewhat of a steakhouse chain but not bad.
+* [Hickory Hollow](https://goo.gl/maps/HMFDTQYCTUCNHet3A) - Decent local BBQ
+* [Toasted Yolk](https://g.page/TheToastedYolkCafeHouston?share) - Good breakfast fare
+* [First Watch](https://goo.gl/maps/8q6H9rAxhenfNGSB8) - Another breakfast/diner restaurant.
+* [Lenny's Grill and Subs](https://goo.gl/maps/NMBefQiC82EUE4FZ8) - This is a favorite sub shop destination. Great bread, great ingredients.
+
+# Willow Brook
+
+Down the beltway, there's another Mall area with a little more liveliness.
+
+* [Pappadeaux Seafood Kitchen](https://goo.gl/maps/1vqhLNwgPQEEfuo47) - Next to Pappasitos, this is a good pappa's choice. There is a lot of Cajun in the menu.
+* [Kirin Japanese Seafood & Sushi Buffet](https://goo.gl/maps/3dLAgjp4LjztDnfp6) - I've done the sushi buffet here before it's pretty good!
+* [Dimassi's Mediterraniean](https://goo.gl/maps/BFJV4WUe8BAandJw5) - Good middle eastern food.
+* [Perry's Steakhouse](https://g.page/PerrysSteakhouseGrilleChampions?share) - 4 star steak house. They take reservations
+* [Chuy's Mexican](https://goo.gl/maps/CRBp9LmaYC7yWYGs7) - Great texmex. Make sure you try the "Crack Sauce" with your chips.
+* [PF Chang's](https://goo.gl/maps/hMcqQM1Nd2Kw8SVUA)
+* [Carraba's Italian](https://goo.gl/maps/JGaNNoyETatzdTi39) - Good Italian food
+* [Bluewater Seafood - Champions](https://goo.gl/maps/i2a3a9ZTpjiFJTYJ7)
+* [Fuddruckers Burgers](https://goo.gl/maps/nVPgjyPy3QsX7D3h7) - Great burgers with wedge fries.
+* [Freebirds World Burrito](https://goo.gl/maps/tuzf8vU4pKCn1Eim7) - Top notch burritos MUCH better than Chipolte. Say hi to lady liberty!
+
+# The Woodlands 
+
+This is a little bit of a drive but has some really nice restaurants and hangout areas.
+
+* [Grimaldi's Pizza](https://goo.gl/maps/vBDhD5vFkpaKrUug7) - Great sit down pizza with big chunks of mozzerella
+* [Macaroni Grill](https://goo.gl/maps/waegd3WWZf1hFGr39)
+* [Landrys Seafood](https://goo.gl/maps/6PhXAjaEGRYTPtbZ6) - Good outdoor seating along the river walk
+* [Freebirds World Burrito](https://goo.gl/maps/n1R6JyQm3dwGduuS9) - Top notch burritos MUCH better than Chipolte. Say hi to lady liberty!
+* [Ghengis Grill](https://goo.gl/maps/Dtg6befVJSvDJxv98) - Choose your ingredients and they cook it.
+
+* 
+
+# Bars
+* [Baker Street Pub](https://goo.gl/maps/kpkqkKLSigjSe746A) - Awesome british pub in the woodlands
+* [Goose's Acre](https://g.page/GoosesAcre?share) - Nice outdoor seating by the river walk in the woodlands
+* 
