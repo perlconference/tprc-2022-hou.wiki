@@ -19,6 +19,9 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * Brown Sugar's BBQ
 * [International Market](https://goo.gl/maps/v2prp5kDDSJEutHHA) - I have never been but it has some food joints in it.
 * Pollo Campero
+* Popeyes Louisiana Kitchen (fast food)
+* Church's Chicken (fast food)
+* 
 
 * [Ichibon Hiubachi and Sushi](https://goo.gl/maps/yq8mrbLFPZNMy6cn6) - 
 
@@ -32,6 +35,8 @@ There are several restaurants within walking distance or a 1-minute drive away. 
 * [Toasted Yolk](https://g.page/TheToastedYolkCafeHouston?share) - Good breakfast fare
 * [First Watch](https://goo.gl/maps/8q6H9rAxhenfNGSB8) - Another breakfast/diner restaurant.
 * [Lenny's Grill and Subs](https://goo.gl/maps/NMBefQiC82EUE4FZ8) - This is a favorite sub-shop destination. Great bread, great ingredients.
+* [Waffle House](https://goo.gl/maps/RqYJCxrXKp9wt3NX9) - Short order diner
+* [Denny's Diner](https://goo.gl/maps/yyxQpu5752S6K2T39)
 
 # Willow Brook
 
