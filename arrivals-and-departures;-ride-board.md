@@ -21,7 +21,7 @@
 
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
-| 10:12 IAH | Makoto Nozaki | [UA 2372](https://flightaware.com/live/flight/UAL2372) LGA | | no, visiting downtown |
+| 10:12 IAH | Makoto Nozaki | [UA 2372](https://flightaware.com/live/flight/UAL2372) LGA | | TBD |
 
 
 ## Wed 22
