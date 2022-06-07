@@ -48,6 +48,7 @@
 | --- | --- | --- | --- | --- |
 | 17:20 IAH | Makoto Nozaki | [UA 2094](https://flightaware.com/live/flight/UAL2094) LGA | | TBD |
 | 17:59 IAH | R Geoffrey Avery | [AA 1661](https://flightaware.com/live/flight/AAL1661) CLT | [AA 1081](https://flightaware.com/live/flight/AAL1091) PHL | yes |
+| 13:37 IAH | Uri | [JBU 932](https://flightaware.com/live/flight/JBU932) BOS | | yes |
 
 ## Sun 26
 
@@ -58,5 +59,5 @@
 
 | Day | Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- | --- |
-| Unknown | 13:37 IAH | Uri | [JBU 932](https://flightaware.com/live/flight/JBU932) BOS | | yes |
+
 
