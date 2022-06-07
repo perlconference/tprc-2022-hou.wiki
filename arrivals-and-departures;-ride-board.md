@@ -16,7 +16,7 @@
 
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
-
+| 12:52 IAH | Uri | [JBU 2033](https://flightaware.com/live/flight/JBU2033) BOS | | yes |
 ## Tue 21
 
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
@@ -33,7 +33,7 @@
 
 | Day | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
 | --- | --- | --- |  --- |  --- |  --- |
-| Unknown | 12:52 IAH | Uri | [JBU 2033](https://flightaware.com/live/flight/JBU2033) BOS | | yes |
+
 
 # Departures
 
