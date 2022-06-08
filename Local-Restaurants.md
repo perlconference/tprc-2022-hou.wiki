@@ -85,6 +85,27 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Mucky Duck](https://g.page/Mcgonigelspubbar?share) - Food and Music
 * [Kenny and Ziggy's](https://goo.gl/maps/QR6DRPQombYiMWK19) - Authentic New York Deli
 * [Goode Company BBQ](https://goo.gl/maps/yQytJJ3YkQ37ST2U9)
+* [Niko Nikos](http://www.nikonikos.com/) - Voted best Greek food in Houston
+* [Sushi Sakura](https://www.mysushisakura.com/) - Revolving sushi bar
+* [Star Pizza](https://www.starpizza.net/) - Since 1976
+* [Pho Mai Tai](http://places.singleplatform.com/pho-huong-giang-2/menu) - Vietnamese
+* [Ranoush Cafe](http://places.singleplatform.com/rnosh-cafe/menu) - Middle Eastern
+* Chapultepec Lupita - 813 Richmond Ave, Houston, TX 77006 - Closes 4AM
+* [Mazaj Cafe](http://mazajcafehtx.com/) - Mediterranean food and hookah. Open Late
+* [Gypsy Poet](https://www.thegypsypoet.us/) - LGBTQ+ friendly pizza
+* [Bravery Chef Hall](http://braverychefhall.com/) - 7 chef-driven restaurants and 3 innovative bar concepts in the heart of downtown
+* [King's BierHaus](http://evrl.ink/kings-heights) - German
+* [Loro](https://www.loroeats.com/) - Asian fusion cuisine
+* [La Lucha](http://laluchatx.com/) - Southern fused with Mexican
+* [Better Luck Tomorrow](http://betterlucktomorrowhou.com/) - Bar & Grill
+* [Xin Chào](http://xinchaohtx.com/) - Contemporary Vietnamese using locally-sourced ingredients
+* [Theodore Rex](http://trexhouston.com/) - Fancy, reservations required
+* [Handies Douzo](http://www.handiesdouzo.com/) - Japanese hand rolls, reservations accepted
+* [Gatlin's BBQ](http://gatlinsbbq.com/) - Definitive, family-owned BBQ establishment
+* [State of Grace](https://stateofgracetx.com/) - New American Southern cooking
+* [Govinda's Vegitarian Cuisine](https://govindashou.com/) - No Garlic, Onions nor Mushrooms. Also, no meat :)
+* [Snooze, an A.M. Eatery](https://www.snoozeeatery.com/) - Breakfast and Lunch spot with a commitment to Diversity, Equity, Inclusion & Belonging
+* [Phat Eatery](https://www.phateatery.com/) - Malaysian/Singaporean street food in Katy Asian Town (actually, the whole Asiatown development is awesome)
 
 ## Bars
 
