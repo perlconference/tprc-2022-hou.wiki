@@ -90,24 +90,49 @@ These recommendations are a little bit of a journey but come highly recommended 
 * [Star Pizza](https://www.starpizza.net/) - Since 1976
 * [Pho Mai Tai](http://places.singleplatform.com/pho-huong-giang-2/menu) - Vietnamese
 * [Ranoush Cafe](http://places.singleplatform.com/rnosh-cafe/menu) - Middle Eastern
-* Chapultepec Lupita - 813 Richmond Ave, Houston, TX 77006 - Closes 4AM
+* Chapultepec Lupita (813 Richmond Ave, Houston, TX 77006) - Tex-Mex joint open 24/7 Thursday through Monday
 * [Mazaj Cafe](http://mazajcafehtx.com/) - Mediterranean food and hookah. Open Late
-* [Gypsy Poet](https://www.thegypsypoet.us/) - LGBTQ+ friendly pizza
+* [Gypsy Poet](https://www.thegypsypoet.us/) - Artisan pizzeria with open mic and live poetry
 * [Bravery Chef Hall](http://braverychefhall.com/) - 7 chef-driven restaurants and 3 innovative bar concepts in the heart of downtown
-* [King's BierHaus](http://evrl.ink/kings-heights) - German
-* [Loro](https://www.loroeats.com/) - Asian fusion cuisine
+* [King's BierHaus](http://evrl.ink/kings-heights) - German beers, bratwurst, and more
+* [Loro](https://www.loroeats.com/) - Asian smokehouse and bar
 * [La Lucha](http://laluchatx.com/) - Southern fused with Mexican
-* [Better Luck Tomorrow](http://betterlucktomorrowhou.com/) - Bar & Grill
+* [Better Luck Tomorrow](http://betterlucktomorrowhou.com/) - Bar & Grill serving food until 11PM with drink specials dependent on the weather
 * [Xin Chào](http://xinchaohtx.com/) - Contemporary Vietnamese using locally-sourced ingredients
-* [Theodore Rex](http://trexhouston.com/) - Fancy, reservations required
-* [Handies Douzo](http://www.handiesdouzo.com/) - Japanese hand rolls, reservations accepted
+* [Theodore Rex](http://trexhouston.com/) - Fancy; reservations required
+* [Handies Douzo](http://www.handiesdouzo.com/) - Japanese hand rolls; reservations accepted
 * [Gatlin's BBQ](http://gatlinsbbq.com/) - Definitive, family-owned BBQ establishment
 * [State of Grace](https://stateofgracetx.com/) - New American Southern cooking
-* [Govinda's Vegitarian Cuisine](https://govindashou.com/) - No Garlic, Onions nor Mushrooms. Also, no meat :)
-* [Snooze, an A.M. Eatery](https://www.snoozeeatery.com/) - Breakfast and Lunch spot with a commitment to Diversity, Equity, Inclusion & Belonging
+* [Govinda's Vegetarian Cuisine](https://govindashou.com/) - No Garlic, Onions nor Mushrooms. Also, no meat :)
+* [Snooze, an A.M. Eatery](https://www.snoozeeatery.com/) - Breakfast and lunch spot with a commitment to diversity, equity, inclusion & belonging
 * [Phat Eatery](https://www.phateatery.com/) - Malaysian/Singaporean street food in Katy Asian Town (actually, the whole Asiatown development is awesome)
+* [Finn Hall](http://finnhallhou.com/) - A food court with many options
+* [Underground Hall](http://www.undergroundhall.com/) - Another food court with more options
+* [Kenny & Ziggy's New York Delicatessen](http://www.kennyandziggys.com/) - Authentic New York deli with sandwiches as big as your head (and eclairs as big as an arm)
+* [McGonigel's Mucky Duck](https://www.mcgonigels.com/) - Irish Pub with music
+* [Hobbit Cafe](http://www.hobbitcafehtx.com/) - Quirky and nerdy since 1972
+* [Carriage House Cafe](https://carriagehousecafe.net/) - Comfort food in a charming old-timey saloon setup
+* [Goodson's Cafe](http://www.goodsonscafe.com/) - Southern home-cooking on the outskirts of town (in Tomball)
+* [Tiny Boxwoods](http://tinyboxwoods.com/) - Upscale-casual cafe serving breakfast and lunch
+* [Bosscat Kitchen & Libations](https://www.bosscatkitchen-houston.com/) - Rustic, industrial space for elevated American food and whiskey enthusiasts
+* [Pizaro's Pizza Napoletana](http://pizarospizza.com/) - original Napoletana pizzeria offering Detroit and New York style pizzas as well
+* [North Italia](https://www.northitalia.com/) - Fresh, seasonal Italian
+* [Pondicheri](http://www.pondicheri.com/) - Unique dishes inspired by the streets of Mumbai
+* [Fat Cat Creamery](http://www.fatcatcreamery.com/) - Small, locavore ice cream parlor
+* [Ruggles Black](https://rugglesblack.com/) - French-American cuisine and Indian flavours with Paleo options
+* [Weights + Measures](https://weights-measures.getbento.com/) - Restaurant-slash-bar-slash-bakery
+* [Moon Tower Inn](http://www.moontowerinn.com/) - Game-meat and specialty hot dogs
+* [Blue Nile](https://bluenilerestaurant.com/) - Yummy Ethiopian food, coffee, and deserts
+* [Himalaya Restaurant](http://www.himalayarestauranthouston.com/) - Indian & Pakistani specialties, some vegetarian choices. BYOB
+* [Burns Original BBQ](http://burnsoriginalbbq.com/) - A+ meats
+* [The Pit Room](http://www.thepitroombbq.com/) - Texas-style BBQ plus tacos and more
+* [Be More Pacific](http://www.bemorepacifickitchenandbar.com/) - Delicious Filipino food
+* [Brasserie Du Parc](http://www.brasserieduparc.net/) - French cuisine and crêpes
+* [Hyde Park](https://hydeparknasa.com/) - Wood-fired kitchen halfway to Galveston beach (in Webster)
+* [Rosie Cannonball](https://www.rosiecannonball.com/) - Legit Modern European
+* [Duck N Bao](https://ducknbao.com/) - Contemporary Chinese with hand-made soup dumplings
 
-## Bars
+## Bars/Breweries
 
 Some of these bars are a little ways away. Nothing wrong with local bars too!
 
@@ -117,5 +142,20 @@ Some of these bars are a little ways away. Nothing wrong with local bars too!
 * [Molly's Pub](https://goo.gl/maps/TUz4TBsqECzR7U5B8) - Just south of the woodlands.
 * [The Flying Saucer](https://g.page/FlyingSaucerHouston?share) - Hundreds of beers on tap downtown
 * [Dean's](https://g.page/deansdowntown?share) - Part of a row of bars downtown
-* [El Club No Minors](https://g.page/elpatioakaclubnominors?share) - Beware the blue Margaritas and roaving mariachis 
+* [El Club No Minors](https://g.page/elpatioakaclubnominors?share) - Beware the blue Margaritas and roving mariachis 
 * [Little Woodrows](https://goo.gl/maps/9U88FsJQGsSUbHLPA) - Outdoor bar
+* [Karbach Brewing Co.](http://www.karbachbrewing.com/) - German-style brewery with gastropub fare
+* [Saint Arnold Brewing Company](http://www.saintarnold.com/) - Craft brewery and pub grub
+* [Axelrad Beer Garden](http://www.axelradbeergarden.com/) - Outdoor setup with hammocks and food trucks
+* [AvantGarden](http://www.avantgardenhouston.com/) - Historic house with social patio and dance performances
+* [B-52 Brewing Co.](http://b52brewing.com/) - A bit of a drive, but worth it (in Conroe)
+* [Southern Star Brewing](http://southernstarbrewing.com/) - Seasonal craft beers and food trucks (in Conroe)
+* [Copperhead Brewery](http://www.copperheadbrewery.com/) - Family friendly atmosphere, board games, and pool table (in Conroe)
+* [Poison Girl](http://poisongirlbar.com/) - Pinball machines and a photo booth here
+* [Grand Prize Bar](https://www.grandpasbar.com/) - Fav slippery slope since 2010
+* [Big Star Bar](http://www.bigstarbar.com/) - Fire pits and picnic tables outside
+* [Sassafras](https://m.facebook.com/sassafrashouston/) - Neighborhood bar with jukebox and pool table
+* Little Danny Speedo's Go Fly a Kite Lounge - Named after Danny Hall
+* [Houston Watch Company](http://www.houstonwatchcompany.com/) - Used to be a watch shop
+* [Johnny's Gold Brick](http://www.johnnysgoldbrick.com/) - Classic cocktails and unconventional drinks too
+* [La Carafe Wine Bar](http://www.owlnet.rice.edu/~hans320/projects/lacarafe/) - Intimate, worn, dimly lit, with a glorious history. Cash only!
