@@ -8,3 +8,4 @@ Please sign up so we know how many to tell the Restaurant to plan for.
 
 * [Todd Rinaldo](https://github.com/toddr)
 * [Dimitrios Kechagias](https://github.com/dkechag)
+* [Felipe Gasper](https://github.com/FGasper)
