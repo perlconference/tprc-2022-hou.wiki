@@ -4,3 +4,4 @@ We're tentatively planning on having an arrival dinner 6:30 PM at [Pappasitos](h
 
 
 * [Todd Rinaldo](https://github.com/toddr)
+* [Dimitrios Kechagias](https://github.com/dkechag)
