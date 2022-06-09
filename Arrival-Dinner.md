@@ -11,5 +11,6 @@ Please sign up so we know how many to tell the Restaurant to plan for.
 * [Felipe Gasper](https://github.com/FGasper)
 * [Mary Wior](https://github.com/dreamingkat)
 * [Daina Pettit](https://github.com/dainapettit)
+* [Matthew Persico](https://github.com/matthewpersico)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
