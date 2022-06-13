@@ -1,8 +1,8 @@
-**Q:** Where can can I collaborate and share information with conference attendees?
+**Q: Where can can I collaborate and share information with conference attendees?**
 
 **A:** This is a community event. While the schedule is set for talks throughout the day, often the ad-hoc meetings and collaborations during the conference prove to be the most valuable. [We provide a wiki for attendees to collaborate and share information during the event.](https://tprc.us/wiki)
 
-**Q:** How can I communicate with other attendees around the event?
+**Q: How can I communicate with other attendees around the event?**
 
 **A:** In the past few years, we have invited attendees to join our TPF slack channel. Check your inbox (or spam) for an invite. Or [contact us](https://tprc.us/tprc-2022-hou/contact-us/) with an email address you'd like to get an invite.
 
