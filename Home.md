@@ -2,6 +2,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * [TPRC 2022 Home Page](http://www.perlconference.us/tprc-2022-hou/)
 * [About Lightning Talks](https://perlconference.us/tprc-2022-hou/lightning-talks/)
+* [[Conference FAQ]]
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
 * [Hallway++](https://shadowcat.co.uk/blog/matt-s-trout/hwppna-2013/)
