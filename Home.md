@@ -20,6 +20,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Baseball BOF]] (Astros vs. Mets, Tue)
 * [[Rock Climbing BOF]]
 * [[Game Night]]
+* [[Zymurgy BOF]]
 
 
 ## Pre-Conference Activities
