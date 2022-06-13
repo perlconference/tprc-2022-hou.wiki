@@ -13,5 +13,6 @@ Please sign up so we know how many to tell the Restaurant to plan for.
 * [Daina Pettit](https://github.com/dainapettit)
 * [Matthew Persico](https://github.com/matthewpersico)
 * [Travis Holloway](https://github.com/cPholloway)
+* [Brian Kelly](https://github.com/briankelly13)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
