@@ -13,7 +13,7 @@ Please sign up so we know how many to tell the Restaurant to plan for.
 * [Daina Pettit](https://github.com/dainapettit)
 * [Matthew Persico](https://github.com/matthewpersico)
 * [Travis Holloway](https://github.com/cPholloway)
-* [Brian Kelly](https://github.com/briankelly13)
+* [Brian Kelly](https://github.com/briankelly13) - need ride or happy to share taxi
 * [George & Andy Baugh](https://github.com/Troglodyne-Internet-Widgets)
 * [R Geoffrey Avery](https://github.com/rGeoffrey) - need ride
 
