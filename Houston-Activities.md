@@ -6,6 +6,7 @@ If you are visiting Houston and have a few extra days, here are some things you 
   * [National Museum of Funeral History](https://www.nmfh.org/)
   * [iFly The Woodlands](https://www.iflyworld.com/)
   * [Splash Town](https://www.sixflags.com/splashtown)
+  * [Lanier Theological Library](http://www.laniertheologicallibrary.org/)
 * In the Museum District, they have:
   * [The Houston Zoo](https://www.houstonzoo.org/)
   * [The Museum of Natural Science](https://www.hmns.org/)
