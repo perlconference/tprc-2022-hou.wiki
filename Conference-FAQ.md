@@ -8,13 +8,14 @@ Return to [Main Page](https://github.com/perlconference/tprc-2022-hou/wiki)
 
 **A:** In the past few years, we have invited attendees to join our TPF slack channel. Check your inbox (or spam) for an invite. Or [contact us](https://tprc.us/tprc-2022-hou/contact-us/) with an email address you'd like to get an invite.
 
-**Q: What's a lightning talk?**
+**Q: What's a Lightning Talk & how to register?**
 
-**A:** Lighting talks are a great way to talk about something too short to cover in a formal talk. We have openings for more talks. Find out more about it here: [Submit your Lighting Talk](https://tprc.us/tprc-2022-hou/lightning-talks/) 
+**A:** Lighting talks are a great way to talk about something too short to cover in a formal talk. We have openings for more talks. Find out more about it here: [Submit your Lightning Talk](https://tprc.us/tprc-2022-hou/lightning-talks/) 
 
 **Q: Will food be served during the conference?**
 
 **A:** We plan to provide a light breakfast and lunch. Some may choose to join us for that or venture outside the hotel and come back.
+In addition, we will serve a dinner on Thursday (view Thursday Night).
 
 **Q: What's going on Tuesday night (Arrival)**
 
@@ -26,7 +27,7 @@ Return to [Main Page](https://github.com/perlconference/tprc-2022-hou/wiki)
 
 **Q: What's happening Thursday night?**
 
-**A:** Thursday is the conference dinner and Game night. We will be hosting a conference dinner at the hotel. Following dinner, we will be holding a card or board game night in the conference area. Be sure to bring your favorite games to the event!
+**A:** Thursday is the conference dinner and Game night. We will be hosting a conference dinner at the hotel. Following dinner, we will be holding a card or board game night in the conference area. Be sure to bring your favorite games to the event! Thursday is also the Bad Movie Night. Location & movie to be announced.
 
 **Q: What's game night?**
 
