@@ -15,4 +15,4 @@ Forward-thinking hackers can note their projects and/or projected presence here:
 * Bruce Gray (Util)
 * Brian Scannell
 * Dean Hamstead
-
+* [Mark Gardner](https://phoenixtrap.com) - interested in language server for non-VS Code editor ([BBEdit](http://www.barebones.com/products/bbedit/))
