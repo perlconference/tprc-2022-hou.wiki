@@ -21,6 +21,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Rock Climbing BOF]]
 * [[Game Night]]
 * [[Zymurgy BOF]]
+* [[Johnson Space Center visit]]
 
 
 ## Pre-Conference Activities
