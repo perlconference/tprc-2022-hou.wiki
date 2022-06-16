@@ -5,4 +5,10 @@ List any games you're bringing here:
   * The Great Dalmuti
   * Doomlings
   * Fluxx (one or more variants)
+* GeekRuthie has a strong preference for basically-mindless, not-terribly-competitive games, so we can chat:
+  * Mille Bornes
+  * Uno
+  * Left-Center-Right
+  * Phase 10
+  * Yahtzee score cards and dice
 
