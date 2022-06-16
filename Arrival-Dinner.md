@@ -20,5 +20,6 @@ Please sign up so we know how many to tell the Restaurant to plan for.
 * [Mark Gardner](https://phoenixtrap.com)
 * Brian Mielke (I will be there a bit late due to my arrival time so don't wait for me.)
 * [Bruce & Sarah Gray](https://github.com/Util) - Can take 2 passengers in our car.
+* [Bob Kleemann](https://github.com/rkleemann) - Depending on flight details, might be running late
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
