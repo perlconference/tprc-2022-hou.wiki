@@ -23,6 +23,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * Brian Mielke (I will be there a bit late due to my arrival time so don't wait for me.)
 * [Bruce Gray](https://github.com/Util) & [Sarah Gray](https://tprc2022.sched.com/sarahgray17) - Can take 2 passengers in our car.
 * [Bob Kleemann](https://github.com/rkleemann) - Depending on flight details, might be running late
-* Uri Guttman
+* Uri Guttman - will share a Lyft if others join in.
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
