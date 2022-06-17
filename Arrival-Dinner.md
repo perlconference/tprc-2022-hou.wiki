@@ -1,10 +1,12 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2022-hou/wiki)
 
-We're tentatively planning on having an arrival dinner Tuesday June 21 6:30 PM at [Pappasitos](https://goo.gl/maps/FrSrijXoWi7T65Vo6) just [north of the hotel](https://goo.gl/maps/g6HiK9Xr55cH2rF38). You'll need to bum a ride or catch an uber. 
+We're tentatively planning on having an arrival dinner Tuesday June 21 6:30 PM at [Pappasitos](https://goo.gl/maps/FrSrijXoWi7T65Vo6) just [north of the hotel](https://goo.gl/maps/g6HiK9Xr55cH2rF38). You'll need to bum a ride or catch an uber. The hotel only shuttles to the airport so that isn't an option.
 
 NOTE: Other dinners happen the night before the conference including the [Alt Arrival Dinner](Alt-Arrival-Dinner)
 
-Please sign up so we know how many to tell the Restaurant to plan for.
+Please sign up so we know how many to tell the Restaurant to plan for
+
+I recommend you bring cash as individual card payments are not fun for the staff - Uri (with plenty of experience running YAPC dinners)
 
 * [Todd Rinaldo](https://github.com/toddr)
 * [Dimitrios Kechagias](https://github.com/dkechag)
