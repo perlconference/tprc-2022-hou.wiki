@@ -17,6 +17,9 @@
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
 | 12:52 IAH | Uri | [JBU 2033](https://flightaware.com/live/flight/JBU2033) BOS | | yes |
+| 17:00     | Bruce & Sarah Gray | Car | | |
+
+
 ## Tue 21
 
 | Arrive | Name | Flight | Previous Flight(s) | taking hotel shuttle |
@@ -54,6 +57,8 @@
 
 | Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
+| 08:00     | Bruce & Sarah Gray | Car | | |
+
 
 ## Other
 
