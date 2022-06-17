@@ -5,6 +5,9 @@ List any games you're bringing here:
   * The Great Dalmuti
   * Doomlings
   * Fluxx (one or more variants)
+
+Uri loves fluxx!
+
 * GeekRuthie has a strong preference for basically-mindless, not-terribly-competitive games, so we can chat:
   * Mille Bornes
   * Uno
@@ -13,4 +16,6 @@ List any games you're bringing here:
   * Yahtzee score cards and dice
 * cLive ;-) (Clive Holloway)
   * Cards Against Humanity
+
+Uri loves cards
 
