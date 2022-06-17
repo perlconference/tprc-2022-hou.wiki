@@ -7,3 +7,4 @@ We'll leave from the hotel around 6:30 on Wednesday, June 22, after the mixer ev
 Please RSVP here:
 
 * Dave Rolsky
+* Jon Dyer
