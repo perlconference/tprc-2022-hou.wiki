@@ -4,6 +4,10 @@ If you are visiting Houston and have a few extra days, here are some things you 
 
 * Near the hotel
   * [National Museum of Funeral History](https://www.nmfh.org/)
+    * Tuesday trip, add your name if you want to try to join
+      * rGeoffrey Avery
+      * Stephen Lembark
+      * Joan Zawin
   * [iFly The Woodlands](https://www.iflyworld.com/)
   * [Splash Town](https://www.sixflags.com/splashtown)
   * [Lanier Theological Library](http://www.laniertheologicallibrary.org/)
