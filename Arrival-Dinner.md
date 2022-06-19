@@ -25,5 +25,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Bob Kleemann](https://github.com/rkleemann) - Depending on flight details, might be running late
 * Uri Guttman - will share a Lyft if others join in.
 * [Tristan Wallace](https://githube.com/miraenda)
+* [bulk88](https://www.instagram.com/bulkny/)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
