@@ -58,6 +58,7 @@
 | Depart | Name | Flight | Later Flight(s) | taking hotel shuttle |
 | --- | --- | --- | --- | --- |
 | 08:00     | Bruce & Sarah Gray | Car | | |
+| 16:50     | Abigail | UA 20 | | yes |
 
 
 ## Other
