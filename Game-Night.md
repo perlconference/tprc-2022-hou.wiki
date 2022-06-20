@@ -14,8 +14,20 @@ Uri loves fluxx!
   * Left-Center-Right
   * Phase 10
   * Yahtzee score cards and dice
+
 * cLive ;-) (Clive Holloway)
   * Cards Against Humanity
 
 Uri loves cards
+
+* [Bruce Gray](https://github.com/Util) & [Sarah Gray](https://tprc2022.sched.com/sarahgray17)
+  * Zombie Fluxx
+  * Astronomy Fluxx
+  * Fantasy Fluxx
+  * Marvel Fluxx
+  * Oz Fluxx
+  * Eco Fluxx
+  * Family Fluxx
+  * Codenames: Pictures
+
 
