@@ -19,7 +19,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [George & Andy Baugh](https://github.com/Troglodyne-Internet-Widgets)
 * [R Geoffrey Avery](https://github.com/rGeoffrey) - need ride
 * [Brian Scannell](https://github.com/bscan/)
-* [Mark Gardner](https://phoenixtrap.com)
 * Brian Mielke (I will be there a bit late due to my arrival time so don't wait for me.)
 * [Bruce Gray](https://github.com/Util) & [Sarah Gray](https://tprc2022.sched.com/sarahgray17) - Can take 2 passengers in our car.
 * [Bob Kleemann](https://github.com/rkleemann) - Depending on flight details, might be running late
