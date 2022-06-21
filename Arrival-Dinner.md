@@ -9,7 +9,7 @@ Please sign up so we know how many to tell the Restaurant to plan for
 I recommend you bring cash as individual card payments are not fun for the staff - Uri (with plenty of experience running YAPC dinners)
 
 * [Todd Rinaldo](https://github.com/toddr)
-* [Dimitrios Kechagias](https://github.com/dkechag) - happy to share taxi
+* [Dimitrios Kechagias](https://github.com/dkechag)
 * [Felipe Gasper](https://github.com/FGasper)
 * [Mary Wior](https://github.com/dreamingkat)
 * [Daina Pettit](https://github.com/dainapettit)
@@ -33,5 +33,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Donald Holl](https://github.com/FRooter)
 * [David Hand](https://tprc2022.sched.com/Ptolemarch) - has room for three passengers.
 * [Mark Flickinger](https://github.com/mark-5)
+* [Michael Hamlin](https://github.com/myrrhlin)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
