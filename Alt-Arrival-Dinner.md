@@ -1,6 +1,6 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2022-hou/wiki)
 
-We'll go to a vegan-friendly place for dinner on Tuesday, June 21 (night before the conference starts).
+We'll go to a vegan-friendly place for dinner on Tuesday, June 21 (night before the conference starts). We'll leave from the lobby at 6:15.
 
 Suggestions for where to go are welcome:
 
