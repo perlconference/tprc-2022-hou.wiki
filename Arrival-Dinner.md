@@ -32,5 +32,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Daniel Sockwell (codesections)](https://github.com/codesections)
 * [Donald Holl](https://github.com/FRooter)
 * [David Hand](https://tprc2022.sched.com/Ptolemarch) - has room for three passengers.
+* [Mark Flickinger](https://github.com/mark-5)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
