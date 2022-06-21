@@ -1,5 +1,7 @@
 Return to [Main Page](https://github.com/perlconference/tprc-2022-hou/wiki)
 
+Hackathon space is held in Gallileo
+
 # Hackathons
 
 We have space for face-to-face collaboration for the full day before the conference (Tuesday June 21st), and the full day after the conference (Saturday June 25th). We will do our best to connect Volunteers to Projects, or you might get a boost from working on your own project in a room full of knowledgeable peers. 
