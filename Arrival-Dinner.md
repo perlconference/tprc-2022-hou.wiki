@@ -17,10 +17,10 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Travis Holloway](https://github.com/cPholloway)
 * [Brian Kelly](https://github.com/briankelly13) - need ride or happy to share taxi
 * [George & Andy Baugh](https://github.com/Troglodyne-Internet-Widgets)
-* [R Geoffrey Avery](https://github.com/rGeoffrey) - need ride
+* [R Geoffrey Avery](https://github.com/rGeoffrey) - ~~need ride~~ Riding with Bruce and Sarah
 * [Brian Scannell](https://github.com/bscan/)
 * Brian Mielke (I will be there a bit late due to my arrival time so don't wait for me.)
-* [Bruce Gray](https://github.com/Util) & [Sarah Gray](https://tprc2022.sched.com/sarahgray17) - Uri is riding with us. We can take 1 more passenger in our car.
+* [Bruce Gray](https://github.com/Util) & [Sarah Gray](https://tprc2022.sched.com/sarahgray17) - Uri and [R Geoffrey Avery](https://github.com/rGeoffrey) are riding with us.
 * [Bob Kleemann](https://github.com/rkleemann) - Depending on flight details, might be running late
 * Uri Guttman - ~~will share a Lyft if others join in.~~ Riding with Bruce and Sarah
 * [Tristan Wallace](https://githube.com/miraenda)
