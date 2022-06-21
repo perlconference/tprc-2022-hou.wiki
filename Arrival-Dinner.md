@@ -9,7 +9,7 @@ Please sign up so we know how many to tell the Restaurant to plan for
 I recommend you bring cash as individual card payments are not fun for the staff - Uri (with plenty of experience running YAPC dinners)
 
 * [Todd Rinaldo](https://github.com/toddr)
-* [Dimitrios Kechagias](https://github.com/dkechag)
+* [Dimitrios Kechagias](https://github.com/dkechag) - happy to share taxi
 * [Felipe Gasper](https://github.com/FGasper)
 * [Mary Wior](https://github.com/dreamingkat)
 * [Daina Pettit](https://github.com/dainapettit)
