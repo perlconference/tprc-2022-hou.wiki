@@ -15,5 +15,5 @@ Forward-thinking hackers can note their projects and/or projected presence here:
 * Bruce Gray (Util)
 * Brian Scannell
 * Dean Hamstead
-* [Mark Gardner](https://phoenixtrap.com) - interested in language server for non-VS Code editor ([BBEdit](http://www.barebones.com/products/bbedit/))
+* [Mark Gardner](https://phoenixtrap.com) - interested in language server for non-VS Code editor ([BBEdit](http://www.barebones.com/products/bbedit/)), will be arriving late Tuesday morning
 * D Ruth Holloway (GeekRuthie) - will be working on my own projects, but available for Dancer2/DBIx::Class-ey sorts of questions/assistance/ideas.
