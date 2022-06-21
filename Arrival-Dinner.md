@@ -29,5 +29,6 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Shelby Lucci](https://github.com/TFPyro)
 * [Joshua Turcotte](https://github.com/jeturcotte)
 * [Mark Gardner](https://phoenixtrap.com)
+* [Daniel Sockwell (codesections)](https://github.com/codesections)
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
