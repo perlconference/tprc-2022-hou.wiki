@@ -42,4 +42,5 @@ In addition, we will serve a dinner on Thursday (view Thursday Night).
 **A:** More information can be found in our previous newsletters at [https://news.perlfoundation.org/post/tprc-newsletter-2022-06-02](https://news.perlfoundation.org/post/tprc-newsletter-2022-06-02)
 
 **Q: Will there be any remote options for the conference?**
+
 **A:** The only remote option is to view videos after they are published on https://youtube.com/yapcna. You need to attend to make the hallway track!
