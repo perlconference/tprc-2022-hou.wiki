@@ -31,8 +31,8 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Mark Gardner](https://phoenixtrap.com) - can provide a ride for up to three people
 * [Daniel Sockwell (codesections)](https://github.com/codesections)
 * [Donald Holl](https://github.com/FRooter)
-* [David Hand](https://tprc2022.sched.com/Ptolemarch) - has room for three passengers.
+* [David Hand](https://tprc2022.sched.com/Ptolemarch) - taking [https://github.com/myrrhlin] and has room for two more passengers.
 * [Mark Flickinger](https://github.com/mark-5)
-* [Michael Hamlin](https://github.com/myrrhlin)
+* [Michael Hamlin](https://github.com/myrrhlin) - riding with Ptolemarch
 
 If you have car space and will be at the hotel prior, We suggest gathering in the lobby around 6:15 to travel over.
