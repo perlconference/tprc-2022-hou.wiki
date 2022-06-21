@@ -28,7 +28,7 @@ I recommend you bring cash as individual card payments are not fun for the staff
 * [Steve Lembark](https://photo.wrkhors.com/)
 * [Shelby Lucci](https://github.com/TFPyro)
 * [Joshua Turcotte](https://github.com/jeturcotte)
-* [Mark Gardner](https://phoenixtrap.com)
+* [Mark Gardner](https://phoenixtrap.com) - can provide a ride for up to three people
 * [Daniel Sockwell (codesections)](https://github.com/codesections)
 * [Donald Holl](https://github.com/FRooter)
 * [David Hand](https://tprc2022.sched.com/Ptolemarch) - has room for three passengers.
