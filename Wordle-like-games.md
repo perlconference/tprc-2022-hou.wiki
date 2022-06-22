@@ -15,6 +15,11 @@ Where: ??
 * [absurdle](https://absurdle.xyz/) - adversarial
 * [woordle](https://woordle.nl/) - Dutch
 
+## Help
+
+* [wordle-solver](https://www.wordcheats.com/wordle-solver)
+* [wordle-cheat](https://wordfind.com/wordle-cheat/)
+
 # Math
 
 * [nerdle](https://nerdlegame.com/)
@@ -25,6 +30,10 @@ Where: ??
 * [worldle](https://worldle.teuteuf.fr/)
 * [globle](https://globle-game.com/)
 * [airportle](https://airportle.scottscheapflights.com/)
+
+## Help
+
+* [circles around SIN at 3, 6, 8, 10, 12, 16, and 18 000km](http://www.gcmap.com/mapui?R=8000km%40sin%2C6000km%40sin%2C10000km%40sin%2C12000km%40sin%2C16000km%40sin%2C18000km%40sin%2C3000km%40sin%0D%0A&MS=wls&DU=mi)
 
 # Culture
 
