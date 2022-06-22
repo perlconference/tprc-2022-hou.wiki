@@ -7,3 +7,4 @@ The location is [Cottonwood](https://goo.gl/maps/VdjGrF8xmbV7SvV29). They're wel
 RSVP if you like.
 
 * [Brian Kelly](https://github.com/briankelly13)
+* [Bob Kleemann](https://github.com/rkleemann)
