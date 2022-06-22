@@ -2,6 +2,7 @@
 
 1. [Sudoku by Regexp, part II](https://abigail.github.io/HTML/Talks/Sudoku-variants/title.html) -- 11:00 Wednesday, NQP track (Just keep hitting the space bar to go through the slides and animations)
 2. [Raku -Ofun for Everyone](https://raw.githubusercontent.com/perlconference/tprc-2022-hou/85bbf142bb668d0255ab9e0176c13a87e1bbd83d/slides/Raku_Ofun_for_Everyone.pdf) – 11:30 Wednesday, Raku track  
+3. [NewFangled - Bringing NewRelic to Perl with Alien and FFI Technology](https://alienfile.org/newfangled)
 
 # Previews/Works in Progress
 
