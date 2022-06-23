@@ -8,6 +8,7 @@
 # Lightning Talks - Day 1, Wednesday 4PM
 1. [Mark Gardner: Don't fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf)
 2. Quick intro to Util::H2O: [CPAN](https://metacpan.org/pod/Util::H2O),[GH repo](https://github.com/haukex/Util-H2O)
+3. [Bundling Code With FFI::Platypus - How FFI::C::Stat was born](https://alienfile.org/ffi-stat) Wednesday
 
 # Previews/Works in Progress
 
