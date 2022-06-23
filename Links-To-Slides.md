@@ -5,7 +5,7 @@
 3. [NewFangled - Bringing NewRelic to Perl with Alien and FFI Technology](https://alienfile.org/newfangled) — 1:00pm Wednesday, NQP track
 4. [TPF Summer Activities](https://docs.google.com/presentation/d/1OPyLSs2oSAAaF9A1y_Q8kPHIMXDvI3ZnJ3f4ZUqCByU/edit) — 2:00 PM Wednesday, NQP track
 5. [Mark Gardner: Don't fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf) — Lightning talk 4:00 PM Wednesday
-6. Lightning Talk - intro to [Util::H2O (CPAN)](https://metacpan.org/pod/Util::H2O), [repo](https://github.com/haukex/Util-H2O)
+6. Lightning Talk #3, Day 1 - intro to Util::H2O: [CPAN](https://metacpan.org/pod/Util::H2O),[GH repo](https://github.com/haukex/Util-H2O)
 # Previews/Works in Progress
 
 1. [Perl-OpenMP Stuff (2 related talks)](https://github.com/Perl-OpenMP/The-Perl-Conference-2022-OpenMP)
