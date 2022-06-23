@@ -11,4 +11,4 @@
 
 # Previews/Works in Progress
 
-1. [Perl-OpenMP Stuff (2 related talks)](https://github.com/Perl-OpenMP/The-Perl-Conference-2022-OpenMP)
+1. [Perl-OpenMP talk 1)](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part1.pdf)
