@@ -9,7 +9,6 @@
 1. [Mark Gardner: Don't fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf)
 2. Quick intro to Util::H2O: [CPAN](https://metacpan.org/pod/Util::H2O),[GH repo](https://github.com/haukex/Util-H2O)
 3. [Bundling Code With FFI::Platypus - How FFI::C::Stat was born](https://alienfile.org/ffi-stat) Wednesday
+4. [Perl-OpenMP talk 1](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part1.pdf) - Thurs 11am in Perl track ([super old with more OpenMP details](http://cscads.rice.edu/openmp-combined.pdf))
 
 # Previews/Works in Progress
-
-1. [Perl-OpenMP talk 1](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part1.pdf) - Thurs 11am in Perl track
