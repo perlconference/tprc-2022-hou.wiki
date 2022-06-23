@@ -1,1 +1,3 @@
-TBA
+A tradition now at every Perl Conference. The Birds of A feather have had a meeting where they enjoy the worst that cinema has to offer. This was usually spearheaded by David Adler. This past year he passed on but we need to keep the tradition alive. So come check out a cinematic tragedy and joke around with fellow aficionados. This year's screening will be Rubber, the 2010 hit about a psychokinetic tire that turns to life and then turns to murder. 
+
+https://en.wikipedia.org/wiki/Rubber_(2010_film)
