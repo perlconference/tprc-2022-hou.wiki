@@ -1,10 +1,10 @@
 # Given Talks/Final Artifacts
 
 1. [Sudoku by Regexp, part II](https://abigail.github.io/HTML/Talks/Sudoku-variants/title.html) — 11:00 Wednesday, NQP track (Just keep hitting the space bar to go through the slides and animations)
-2. [Raku -Ofun for Everyone](https://raw.githubusercontent.com/perlconference/tprc-2022-hou/85bbf142bb668d0255ab9e0176c13a87e1bbd83d/slides/Raku_Ofun_for_Everyone.pdf) – 11:30 Wednesday, Raku track  
+2. [Raku -Ofun for Everyone (PDF)](https://raw.githubusercontent.com/perlconference/tprc-2022-hou/85bbf142bb668d0255ab9e0176c13a87e1bbd83d/slides/Raku_Ofun_for_Everyone.pdf) – 11:30 Wednesday, Raku track  
 3. [NewFangled - Bringing NewRelic to Perl with Alien and FFI Technology](https://alienfile.org/newfangled) — 1:00pm Wednesday, NQP track
 4. [TPF Summer Activities](https://docs.google.com/presentation/d/1OPyLSs2oSAAaF9A1y_Q8kPHIMXDvI3ZnJ3f4ZUqCByU/edit) — 2:00 PM Wednesday, NQP track
-5. [Mark Gardner: Don't Fear map and grep](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf) — Lightning talk 4:00 PM Wednesday
+5. [Mark Gardner: Don't Fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf) — Lightning talk 4:00 PM Wednesday
 
 # Previews/Works in Progress
 
