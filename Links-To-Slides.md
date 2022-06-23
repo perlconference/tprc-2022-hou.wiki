@@ -11,4 +11,4 @@
 
 # Previews/Works in Progress
 
-1. [Perl-OpenMP talk 1)](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part1.pdf)
+1. [Perl-OpenMP talk 1](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part1.pdf) - Thurs 11am in Perl track
