@@ -16,4 +16,8 @@
 3. [Bundling Code With FFI::Platypus - How FFI::C::Stat was born](https://alienfile.org/ffi-stat) Wednesday
 4. [CLI Tools I Use - Dave Rolsky](https://presentations.houseabsolute.com/cli-tools-i-use/) - Friday
 
+# Lightning Talks - Day 3, Friday 4PM
+
+1. [Dimitrios Kechagias: SQL::Abstract - Caveat Emptor](https://docs.google.com/presentation/d/1gCaqaD2YN6hRNtLIE6NCqooer0TW5U3r3lnuMC5IQBc/edit?usp=sharing)
+
 # Previews/Works in Progress
