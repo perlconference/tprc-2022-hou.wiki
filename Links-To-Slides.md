@@ -8,6 +8,7 @@
 6. [Perl Navigator](https://docs.google.com/presentation/d/1qpmRiZsNxoxCOw01T_cUER9xB-zuvfCp-vDB1293L7o/edit?usp=sharing) - Thursday 3:00pm 
 7. [Modern Approaches to Ancient Perls](https://drive.google.com/file/d/1u63Olv2QBbKTgz7ViEqnoCm-AvhCGtXG/view?usp=sharing) - Thursday 10:30am
 8. [Fast perceptual image hashing with Perl](https://docs.google.com/presentation/d/1WSm9A5ScapUGUrK8EnxmZfX-CQtNVuSXy24vHPBP-0k/edit?usp=sharing) - [Demo code & images](https://github.com/dkechag/ImagePHash-Talk) - Thursday 13:00
+9. [Why Do Programmers Love Rust? - Dave Rolsky](https://presentations.houseabsolute.com/why-do-programmers-love-rust/) - Hit "S" for speaker notes.
 # Lightning Talks - Day 1, Wednesday 4PM
 1. [Mark Gardner: Don't fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf)
 2. Quick intro to Util::H2O: [CPAN](https://metacpan.org/pod/Util::H2O),[GH repo](https://github.com/haukex/Util-H2O)
