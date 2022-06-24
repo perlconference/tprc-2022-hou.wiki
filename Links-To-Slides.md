@@ -10,11 +10,10 @@
 8. [Fast perceptual image hashing with Perl](https://docs.google.com/presentation/d/1WSm9A5ScapUGUrK8EnxmZfX-CQtNVuSXy24vHPBP-0k/edit?usp=sharing) - [Demo code & images](https://github.com/dkechag/ImagePHash-Talk) - Thursday 13:00
 9. [Why Do Programmers Love Rust? - Dave Rolsky](https://presentations.houseabsolute.com/why-do-programmers-love-rust/) - Hit "S" for speaker notes - Day 2, Thursday, 1:00pm
 10. [Perl-OpenMP talk 2](https://github.com/perlconference/tprc-2022-hou/blob/main/slides/tpc-openmp-part2.pdf), [code examples](https://github.com/Perl-OpenMP/The-Perl-Conference-2022-OpenMP) - Friday 10:30am
-11. [CLI Tools I Use - Dave Rolsky](https://presentations.houseabsolute.com/cli-tools-i-use/) - Friday Lightning Talks
 # Lightning Talks - Day 1, Wednesday 4PM
 1. [Mark Gardner: Don't fear map and grep (PDF)](https://phoenixtrap.com/wp-content/uploads/2022/06/Mark-Gardner-Perl-map-and-grep-TPRC-2022.pdf)
 2. Quick intro to Util::H2O: [CPAN](https://metacpan.org/pod/Util::H2O),[GH repo](https://github.com/haukex/Util-H2O)
 3. [Bundling Code With FFI::Platypus - How FFI::C::Stat was born](https://alienfile.org/ffi-stat) Wednesday
-
+4. [CLI Tools I Use - Dave Rolsky](https://presentations.houseabsolute.com/cli-tools-i-use/) - Friday
 
 # Previews/Works in Progress
