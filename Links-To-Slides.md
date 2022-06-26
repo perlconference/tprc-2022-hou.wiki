@@ -20,5 +20,6 @@
 # Lightning Talks - Day 3, Friday 4PM
 
 1. [Dimitrios Kechagias: SQL::Abstract - Caveat Emptor](https://docs.google.com/presentation/d/1gCaqaD2YN6hRNtLIE6NCqooer0TW5U3r3lnuMC5IQBc/edit?usp=sharing)
+2. [Dispatches_From_Raku](https://raw.githubusercontent.com/perlconference/tprc-2022-hou/90337f524e85ec7d38a91365cfb21b7b9bffb97a/slides/Dispatches_From_Raku.pdf)
 
 # Previews/Works in Progress
